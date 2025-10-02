@@ -1,7 +1,7 @@
 import telebot
 from model import get_class
 import os
-bot = telebot.TeleBot("8467472049:AAHmeznyNtowfPdZIiocaWUgNzdvzaBLokA")
+bot = telebot.TeleBot("")
 @bot.message_handler(commands=['start', 'hello'])
 
 def send_welcome(message):
